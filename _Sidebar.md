@@ -1,16 +1,18 @@
-<ul>
-  <li>Cloud Stack POC
-    <ul>
-      <li><a href="https://aci-github.cisco.com/cloudstack/cloudstack/wiki/Cloudstack-POC">Cloudstack POC</a></li>
-      <li><a href="https://aci-github.cisco.com/cloudstack/cloudstack/wiki/Cloudstack-POC-Lab">Cloudstack POC Lab</a></li>
-      <li><a https://aci-github.cisco.com/cloudstack/cloudstack/wiki/Rack-Controller">Rack Controller</a></li>
-    </ul>
-  </li>
-  li>New CS
-    <ul>
-      <li><a href="https://aci-github.cisco.com/cloudstack/cloudstack/wiki/Cloudstack-POC">Cloudstack POC</a></li>
-      <li><a href="https://aci-github.cisco.com/cloudstack/cloudstack/wiki/Cloudstack-POC-Lab">Cloudstack POC Lab</a></li>
-      <li><a https://aci-github.cisco.com/cloudstack/cloudstack/wiki/Rack-Controller">Rack Controller</a></li>
-    </ul>
-  </li>
-</ul>
+<table border="1">
+    <tr>
+        <td>Cell 1</td>
+        <td>Cell 2</td>
+        <td>Cell 3</td>
+        <td>Cell 4</td>
+        <td><a href="#" id="show_1">Show Extra</a></td>
+    </tr>
+    <tr>
+        <td colspan="5">
+            <div id="extra_1" style="display: none;">
+                <br>hidden row
+                <br>hidden row
+                <br>hidden row
+            </div>
+        </td>
+    </tr>
+</table>
